@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satit-NU M.4 English Midterm Masterplan - Lesson 3 Test Paper</title>
+    <!-- Tailwind CSS CDN for Utility Classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Playfair+Display:ital,wght@0,600;0,800;1,500&display=swap');
+        
+        body {
+            font-family: 'Times New Roman', Times, 'Baskerville', 'Georgia', serif;
+            background-color: #FDFBF7; /* Soft Ivory Cream background */
+            color: #1A1A1A; /* Crisp deep charcoal for text */
+        }
+        
+        .scholarly-font {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .header-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .cinzel {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* Color Scheme System Tokens */
+        .academic-emerald {
+            color: #1E4620;
+        }
+        
+        .bg-academic-emerald {
+            background-color: #1E4620;
+        }
+
+        .border-academic-emerald {
+            border-color: #1E4620;
+        }
+
+        .academic-gold {
+            color: #D4AF37;
+        }
+
+        .bg-academic-gold {
+            background-color: #D4AF37;
+        }
+
+        /* Form Controls Customization */
+        .option-card {
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+            border-width: 1px;
+            border-color: #E2E8F0;
+        }
+
+        .option-card:hover {
+            border-color: #1E4620;
+            background-color: #F4F7F4;
+        }
+
+        input[type="radio"]:checked + label {
+            border-color: #1E4620;
+            background-color: #E8EFE8;
+            font-weight: bold;
+        }
+
+        /* Sticky progress indicator bar */
+        #sticky-progress-container {
+            backdrop-filter: blur(8px);
+            background-color: rgba(253, 251, 247, 0.95);
+        }
+
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: #FFFFFF;
+                color: #000000;
+            }
+            .print-break-page {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body class="p-0 m-0 min-h-screen selection:bg-emerald-200 selection:text-emerald-950">
+
+    <!-- Academic Banner Design Header -->
+    <header class="bg-academic-emerald text-white py-8 px-4 md:px-12 shadow-lg border-b-4 border-[#D4AF37] no-print">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-5">
+                <div class="w-16 h-16 bg-[#FDFBF7] rounded-full flex items-center justify-center text-[#1E4620] font-bold text-2xl border-2 border-[#D4AF37] shadow-md">
+                    NU
+                </div>
+                <div>
+                    <span class="cinzel text-xs tracking-widest text-[#D4AF37] font-bold block mb-1">SATIT-NU DEMONSTRATION SCHOOL</span>
+                    <h1 class="text-2xl md:text-3xl header-serif font-black tracking-tight text-white leading-tight">M.4 English Midterm Masterplan</h1>
+                    <span class="text-sm font-light tracking-wide block italic text-emerald-100">Lesson 3 Assessment: Unit 1 Review + Stative Verbs + Comparatives</span>
+                </div>
+            </div>
+            
+            <div class="flex flex-col items-end text-center md:text-right">
+                <div class="bg-emerald-950/50 py-2 px-4 rounded border border-emerald-700/60 shadow-inner">
+                    <span class="text-xs uppercase font-bold tracking-wider text-emerald-300 block mb-1">TARGET STUDENT</span>
+                    <span class="header-serif text-xl font-bold text-[#D4AF37]">PUTTER (Grade 10 / M.4)</span>
+                </div>
+                <span class="text-xs text-stone-300 italic mt-1 block">Syllabus Alignment: Smart World 2</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Interactive Progress Dashboard & Timer Controls -->
+    <section id="sticky-progress-container" class="sticky top-0 z-50 border-b border-stone-200 shadow-md py-4 px-4 md:px-12 no-print">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <!-- Dynamic K-S-A / Exam Metric counters -->
+            <div class="flex flex-wrap items-center gap-3 text-xs font-semibold">
+                <span class="bg-emerald-100 text-emerald-900 border border-emerald-300 px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm">
+                    <span class="w-2.5 h-2.5 bg-emerald-700 rounded-full animate-pulse"></span>
+                    K-S-A Framework Embedded
+                </span>
+                <span class="bg-[#F9F5EC] text-[#1E4620] border border-[#E0D0AC] px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm">
+                    5E + PBL Aligned
+                </span>
+                <span id="answered-badge" class="bg-stone-100 text-stone-700 border border-stone-300 px-3 py-1.5 rounded-full transition-all shadow-sm">
+                    0 / 45 Items Answered
+                </span>
+            </div>
+
+            <!-- Live Timer Controller Box -->
+            <div class="flex items-center gap-4 w-full md:w-auto justify-end">
+                <div class="bg-stone-950 py-3 px-6 rounded-lg text-center shadow-inner border border-stone-800 flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-500 animate-spin" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <div>
+                        <span class="text-[10px] uppercase font-bold tracking-widest text-stone-400 block">REMAINING TIME</span>
+                        <span id="countdown" class="font-mono text-xl md:text-2xl font-black text-red-500">40:00</span>
+                    </div>
+                </div>
+                
+                <button id="main-submit-btn" onclick="processExamGrading()" class="bg-[#1E4620] hover:bg-[#153216] text-white font-bold px-6 py-3 rounded-md shadow-md transition-all uppercase tracking-wide text-xs border border-[#D4AF37] hover:scale-105 active:scale-95">
+                    Submit Exam Paper
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Main Interactive Workspace -->
+    <main class="max-w-6xl mx-auto my-8 px-4 pb-24">
+        
+        <!-- Welcome Screen & Student Card Context -->
+        <section id="welcome-card" class="bg-[#FDFBF7] border-2 border-academic-emerald p-6 md:p-8 rounded-lg shadow-md mb-8">
+            <h2 class="text-3xl font-black text-[#1E4620] header-serif text-center mb-4">Lesson 3 Term Mastery Examination</h2>
+            <div class="h-1 bg-[#D4AF37] w-32 mx-auto mb-6"></div>
+            
+            <p class="text-stone-700 text-justify text-sm leading-relaxed max-w-4xl mx-auto mb-6">
+                Welcome, <strong class="text-emerald-900">Putter</strong>, to your Unit 1 diagnostic mastery test. This evaluation covers four primary mechanical systems of secondary communicative English: Present Simple routines, Verb-Pattern configurations (Gerunds/Infinitives), Stative vs. Dynamic meanings, and Comparative and Superlative adjective structures. Take your time, focus on precision, and demonstrate your analytical and communication skills.
+            </p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto p-4 bg-stone-50 rounded-lg border border-stone-200">
+                <div class="text-center p-2 border-r border-stone-200">
+                    <span class="text-[10px] text-stone-500 block font-bold uppercase">Target System</span>
+                    <span class="text-xs font-bold text-[#1E4620]">Hybrid PET-FCE</span>
+                </div>
+                <div class="text-center p-2 border-r border-stone-200">
+                    <span class="text-[10px] text-stone-500 block font-bold uppercase">Assessment Frame</span>
+                    <span class="text-xs font-bold text-[#1E4620]">K-S-A / 5E</span>
+                </div>
+                <div class="text-center p-2 border-r border-stone-200">
+                    <span class="text-[10px] text-stone-500 block font-bold uppercase">Total Items</span>
+                    <span class="text-xs font-bold text-[#1E4620]">45 MCQs</span>
+                </div>
+                <div class="text-center p-2">
+                    <span class="text-[10px] text-stone-500 block font-bold uppercase">Standard Limit</span>
+                    <span class="text-xs font-bold text-red-600">40 Minutes</span>
+                </div>
+            </div>
+
+            <div class="text-center mt-6">
+                <button onclick="activateExamProcess()" id="activate-exam-btn" class="bg-[#1E4620] hover:bg-[#153216] text-white font-bold py-3.5 px-10 rounded-md shadow-md hover:shadow-xl transition-all uppercase tracking-widest text-sm border-2 border-[#D4AF37]">
+                    Start Exam Engine Now
+                </button>
+            </div>
+        </section>
+
+        <!-- Core MCQ Form Container -->
+        <form id="master-exam-form" class="hidden select-none transition-all duration-300 opacity-40 pointer-events-none">
+            
+            <!-- SECTION A: Vocabulary & Grammar (PET-style) -->
+            <fieldset class="mb-12">
+                <div class="bg-academic-emerald text-white px-5 py-4 rounded-md mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b-4 border-[#D4AF37] shadow">
+                    <div>
+                        <span class="cinzel text-xs tracking-widest text-amber-300 font-bold block mb-1">PART 1: WARM-UP CLOZE</span>
+                        <h2 class="text-xl font-bold header-serif italic">Section A: PET-Style Lexicon & Grammar Focus</h2>
+                    </div>
+                    <div class="bg-emerald-950/60 py-1.5 px-3 rounded text-right">
+                        <span class="text-[10px] font-bold text-stone-300 uppercase block">Focus Metrics</span>
+                        <span class="text-xs font-bold text-emerald-200">Q1 - Q10 (Knowledge / Remember & Understand)</span>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    
+                    <!-- Q1 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm transition hover:shadow" data-topic="stative" data-bloom="Remember" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q1</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Remember | K-S-A: Knowledge | Skills: Info. Literacy</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Which of the following is a stative verb?</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q1" id="q1-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q1-a" class="block p-3.5 text-sm cursor-pointer">A. run</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q1" id="q1-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q1-b" class="block p-3.5 text-sm cursor-pointer">B. know</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q1" id="q1-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q1-c" class="block p-3.5 text-sm cursor-pointer">C. jump</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q1" id="q1-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q1-d" class="block p-3.5 text-sm cursor-pointer">D. write</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm transition hover:shadow" data-topic="comparative" data-bloom="Remember" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q2</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Remember | K-S-A: Knowledge | Skills: Info. Literacy</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">The comparative form of "good" is __________.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q2" id="q2-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q2-a" class="block p-3.5 text-sm cursor-pointer">A. gooder</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q2" id="q2-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q2-b" class="block p-3.5 text-sm cursor-pointer">B. better</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q2" id="q2-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q2-c" class="block p-3.5 text-sm cursor-pointer">C. more good</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q2" id="q2-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q2-d" class="block p-3.5 text-sm cursor-pointer">D. best</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Remember" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q3</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Remember | K-S-A: Knowledge | Skills: Info. Literacy</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">The superlative form of "bad" is __________.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q3" id="q3-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q3-a" class="block p-3.5 text-sm cursor-pointer">A. worse</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q3" id="q3-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q3-b" class="block p-3.5 text-sm cursor-pointer">B. badder</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q3" id="q3-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q3-c" class="block p-3.5 text-sm cursor-pointer">C. worst</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q3" id="q3-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q3-d" class="block p-3.5 text-sm cursor-pointer">D. baddest</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="stative" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q4</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Which sentence is grammatically correct?</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q4" id="q4-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q4-a" class="block p-3.5 text-sm cursor-pointer">A. I am knowing the answer.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q4" id="q4-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q4-b" class="block p-3.5 text-sm cursor-pointer">B. I know the answer.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q4" id="q4-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q4-c" class="block p-3.5 text-sm cursor-pointer">C. I knowing the answer.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q4" id="q4-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q4-d" class="block p-3.5 text-sm cursor-pointer">D. I knows the answer.</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q5</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "Mt. Everest is _________ mountain in the world."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q5" id="q5-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q5-a" class="block p-3.5 text-sm cursor-pointer">A. tall</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q5" id="q5-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q5-b" class="block p-3.5 text-sm cursor-pointer">B. taller</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q5" id="q5-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q5-c" class="block p-3.5 text-sm cursor-pointer">C. the tallest</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q5" id="q5-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q5-d" class="block p-3.5 text-sm cursor-pointer">D. most tall</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q6 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q6</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "She is _________ than her brother." (tall)</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q6" id="q6-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q6-a" class="block p-3.5 text-sm cursor-pointer">A. taller</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q6" id="q6-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q6-b" class="block p-3.5 text-sm cursor-pointer">B. more tall</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q6" id="q6-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q6-c" class="block p-3.5 text-sm cursor-pointer">C. tallest</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q6" id="q6-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q6-d" class="block p-3.5 text-sm cursor-pointer">D. tall</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q7 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="stative" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q7</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "I _________ the answer." (state verb)</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q7" id="q7-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q7-a" class="block p-3.5 text-sm cursor-pointer">A. am knowing</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q7" id="q7-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q7-b" class="block p-3.5 text-sm cursor-pointer">B. know</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q7" id="q7-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q7-c" class="block p-3.5 text-sm cursor-pointer">C. knows</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q7" id="q7-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q7-d" class="block p-3.5 text-sm cursor-pointer">D. knowing</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q8 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="stative" data-bloom="Apply" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q8</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Knowledge | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Choose the correct sentence: "I _________ chocolate."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q8" id="q8-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q8-a" class="block p-3.5 text-sm cursor-pointer">A. I am liking chocolate.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q8" id="q8-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q8-b" class="block p-3.5 text-sm cursor-pointer">B. I like chocolate.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q8" id="q8-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q8-c" class="block p-3.5 text-sm cursor-pointer">C. I likes chocolate.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q8" id="q8-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q8-d" class="block p-3.5 text-sm cursor-pointer">D. I liking chocolate.</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q9 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="stative" data-bloom="Remember" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q9</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Remember | K-S-A: Knowledge | Skills: Info. Literacy</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">A verb that describes a state rather than an action is called a _________ verb.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q9" id="q9-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q9-a" class="block p-3.5 text-sm cursor-pointer">A. action</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q9" id="q9-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q9-b" class="block p-3.5 text-sm cursor-pointer">B. stative</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q9" id="q9-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q9-c" class="block p-3.5 text-sm cursor-pointer">C. dynamic</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q9" id="q9-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q9-d" class="block p-3.5 text-sm cursor-pointer">D. modal</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q10 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="stative" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q10</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Identify the stative verb in this sentence: "She runs every morning and knows the answer."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q10" id="q10-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q10-a" class="block p-3.5 text-sm cursor-pointer">A. runs</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q10" id="q10-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q10-b" class="block p-3.5 text-sm cursor-pointer">B. every</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q10" id="q10-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q10-c" class="block p-3.5 text-sm cursor-pointer">C. knows</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q10" id="q10-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q10-d" class="block p-3.5 text-sm cursor-pointer">D. morning</label>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <!-- SECTION B: Grammar in Context (Bridging PET -> FCE) -->
+            <fieldset class="mb-12">
+                <div class="bg-academic-emerald text-white px-5 py-4 rounded-md mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b-4 border-[#D4AF37] shadow">
+                    <div>
+                        <span class="cinzel text-xs tracking-widest text-amber-300 font-bold block mb-1">PART 2: SYNTACTIC BRIDGING</span>
+                        <h2 class="text-xl font-bold header-serif italic">Section B: Intermediate Syntactic Applications</h2>
+                    </div>
+                    <div class="bg-emerald-950/60 py-1.5 px-3 rounded text-right">
+                        <span class="text-[10px] font-bold text-stone-300 uppercase block">Focus Metrics</span>
+                        <span class="text-xs font-bold text-emerald-200">Q11 - Q20 (Knowledge + Skills / Apply & Analyze)</span>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+
+                    <!-- Q11 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q11</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "He decided _________ early."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q11" id="q11-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q11-a" class="block p-3.5 text-sm cursor-pointer">A. leave</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q11" id="q11-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q11-b" class="block p-3.5 text-sm cursor-pointer">B. to leave</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q11" id="q11-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q11-c" class="block p-3.5 text-sm cursor-pointer">C. leaving</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q11" id="q11-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q11-d" class="block p-3.5 text-sm cursor-pointer">D. left</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q12 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q12</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "She enjoys _________ tea."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q12" id="q12-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q12-a" class="block p-3.5 text-sm cursor-pointer">A. drink</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q12" id="q12-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q12-b" class="block p-3.5 text-sm cursor-pointer">B. to drink</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q12" id="q12-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q12-c" class="block p-3.5 text-sm cursor-pointer">C. drinking</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q12" id="q12-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q12-d" class="block p-3.5 text-sm cursor-pointer">D. drank</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q13 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q13</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Correct the error: "He is more taller than me."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q13" id="q13-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q13-a" class="block p-3.5 text-sm cursor-pointer">A. He is most taller than me.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q13" id="q13-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q13-b" class="block p-3.5 text-sm cursor-pointer">B. He is taller than me.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q13" id="q13-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q13-c" class="block p-3.5 text-sm cursor-pointer">C. He is more tall than me.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q13" id="q13-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q13-d" class="block p-3.5 text-sm cursor-pointer">D. Already correct.</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q14 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q14</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">The comparative form of "interesting" is _________.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q14" id="q14-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q14-a" class="block p-3.5 text-sm cursor-pointer">A. interestinger</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q14" id="q14-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q14-b" class="block p-3.5 text-sm cursor-pointer">B. more interesting</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q14" id="q14-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q14-c" class="block p-3.5 text-sm cursor-pointer">C. most interesting</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q14" id="q14-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q14-d" class="block p-3.5 text-sm cursor-pointer">D. interestingest</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q15 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="present-simple" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q15</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "Putter _________ in Phitsanulok."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q15" id="q15-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q15-a" class="block p-3.5 text-sm cursor-pointer">A. live</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q15" id="q15-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q15-b" class="block p-3.5 text-sm cursor-pointer">B. lives</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q15" id="q15-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q15-c" class="block p-3.5 text-sm cursor-pointer">C. living</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q15" id="q15-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q15-d" class="block p-3.5 text-sm cursor-pointer">D. is living</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q16 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="present-simple" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q16</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Which sentence is grammatically correct?</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q16" id="q16-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q16-a" class="block p-3.5 text-sm cursor-pointer">A. He don't like tea.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q16" id="q16-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q16-b" class="block p-3.5 text-sm cursor-pointer">B. He doesn't likes tea.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q16" id="q16-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q16-c" class="block p-3.5 text-sm cursor-pointer">C. He doesn't like tea.</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q16" id="q16-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q16-d" class="block p-3.5 text-sm cursor-pointer">D. He not like tea.</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q17 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q17</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "She wants _________ a new bag."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q17" id="q17-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q17-a" class="block p-3.5 text-sm cursor-pointer">A. buy</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q17" id="q17-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q17-b" class="block p-3.5 text-sm cursor-pointer">B. to buy</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q17" id="q17-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q17-c" class="block p-3.5 text-sm cursor-pointer">C. buying</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q17" id="q17-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q17-d" class="block p-3.5 text-sm cursor-pointer">D. bought</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q18 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Analyze" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q18</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Analyze | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Spot the error: "My bag is bigger than yours bag."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q18" id="q18-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q18-a" class="block p-3.5 text-sm cursor-pointer">A. yours bag &rarr; your bag</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q18" id="q18-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q18-b" class="block p-3.5 text-sm cursor-pointer">B. bigger &rarr; biggest</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q18" id="q18-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q18-c" class="block p-3.5 text-sm cursor-pointer">C. than &rarr; as</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q18" id="q18-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q18-d" class="block p-3.5 text-sm cursor-pointer">D. No error</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q19 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="present-simple" data-bloom="Apply" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q19</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Apply | K-S-A: Skills | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Complete: "I usually _________ tennis on weekends."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q19" id="q19-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q19-a" class="block p-3.5 text-sm cursor-pointer">A. play</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q19" id="q19-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q19-b" class="block p-3.5 text-sm cursor-pointer">B. plays</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q19" id="q19-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q19-c" class="block p-3.5 text-sm cursor-pointer">C. playing</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q19" id="q19-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q19-d" class="block p-3.5 text-sm cursor-pointer">D. am playing</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q20 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q20</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Identify the comparative phrase: "Football is more exciting than chess."</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q20" id="q20-a" value="A" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q20-a" class="block p-3.5 text-sm cursor-pointer">A. Football</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q20" id="q20-b" value="B" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q20-b" class="block p-3.5 text-sm cursor-pointer">B. is</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q20" id="q20-c" value="C" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q20-c" class="block p-3.5 text-sm cursor-pointer">C. more exciting than</label>
+                            </div>
+                            <div class="option-card rounded border">
+                                <input type="radio" name="q20" id="q20-d" value="D" class="hidden" onchange="countQuestionsAnswered()">
+                                <label for="q20-d" class="block p-3.5 text-sm cursor-pointer">D. chess</label>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <!-- SECTION C: FCE Use of English Gap-Fill -->
+            <fieldset class="mb-12">
+                <div class="bg-academic-emerald text-white px-5 py-4 rounded-md mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b-4 border-[#D4AF37] shadow">
+                    <div>
+                        <span class="cinzel text-xs tracking-widest text-amber-300 font-bold block mb-1">PART 3: USE OF ENGLISH CLOZE</span>
+                        <h2 class="text-xl font-bold header-serif italic">Section C: FCE-Style Structural Gap-Fill</h2>
+                    </div>
+                    <div class="bg-emerald-950/60 py-1.5 px-3 rounded text-right">
+                        <span class="text-[10px] font-bold text-stone-300 uppercase block">Focus Metrics</span>
+                        <span class="text-xs font-bold text-emerald-200">Q21 - Q32 (Skills / Apply & Analyze)</span>
+                    </div>
+                </div>
+
+                <!-- Structured Passage for Gap Fill -->
+                <div class="bg-ivory border border-stone-300 p-6 md:p-8 rounded-lg shadow-sm leading-relaxed mb-8">
+                    <h3 class="text-center font-bold text-xl header-serif underline mb-4 text-[#1E4620]">Putter's Free Time</h3>
+                    <p class="text-stone-800 text-justify text-base">
+                        Putter is a Grade 10 student at Satit-NU Phitsanulok. He <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">21</span> reading comics on weekends and loves <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">22</span> football with his friends after school. He usually <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">23</span> drawing in the evening because he wants <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">24</span> his art skills. He also decided <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">25</span> the guitar this year. 
+                    </p>
+                    <p class="text-stone-800 text-justify text-base mt-4">
+                        Football is <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">26</span> than chess, but he likes both. He <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">27</span> that small steps lead to big results, so he studies a little every day. His sister is <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">28</span> than him, but they <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">29</span> the same hobbies. Their parents <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">30</span> in a small house near the school. Putter <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">31</span> a car, but he prefers <span class="border-b-2 border-[#D4AF37] px-4 font-mono font-bold text-emerald-800">32</span> his bike to class.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Q21 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 21 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q21" id="q21-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q21-a" class="block p-2 text-xs cursor-pointer">A. enjoys</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q21" id="q21-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q21-b" class="block p-2 text-xs cursor-pointer">B. is enjoying</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q21" id="q21-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q21-c" class="block p-2 text-xs cursor-pointer">C. enjoy</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q21" id="q21-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q21-d" class="block p-2 text-xs cursor-pointer">D. enjoying</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q22 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 22 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q22" id="q22-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q22-a" class="block p-2 text-xs cursor-pointer">A. play</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q22" id="q22-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q22-b" class="block p-2 text-xs cursor-pointer">B. to play</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q22" id="q22-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q22-c" class="block p-2 text-xs cursor-pointer">C. playing</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q22" id="q22-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q22-d" class="block p-2 text-xs cursor-pointer">D. played</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q23 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="present-simple" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 23 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q23" id="q23-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q23-a" class="block p-2 text-xs cursor-pointer">A. practise</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q23" id="q23-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q23-b" class="block p-2 text-xs cursor-pointer">B. practises</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q23" id="q23-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q23-c" class="block p-2 text-xs cursor-pointer">C. practising</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q23" id="q23-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q23-d" class="block p-2 text-xs cursor-pointer">D. is practising</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q24 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 24 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q24" id="q24-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q24-a" class="block p-2 text-xs cursor-pointer">A. improve</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q24" id="q24-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q24-b" class="block p-2 text-xs cursor-pointer">B. to improve</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q24" id="q24-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q24-c" class="block p-2 text-xs cursor-pointer">C. improving</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q24" id="q24-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q24-d" class="block p-2 text-xs cursor-pointer">D. improved</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q25 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 25 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q25" id="q25-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q25-a" class="block p-2 text-xs cursor-pointer">A. learn</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q25" id="q25-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q25-b" class="block p-2 text-xs cursor-pointer">B. to learn</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q25" id="q25-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q25-c" class="block p-2 text-xs cursor-pointer">C. learning</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q25" id="q25-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q25-d" class="block p-2 text-xs cursor-pointer">D. learned</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q26 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="comparative" data-bloom="Analyze" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 26 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q26" id="q26-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q26-a" class="block p-2 text-xs cursor-pointer">A. exciting</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q26" id="q26-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q26-b" class="block p-2 text-xs cursor-pointer">B. more exciting</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q26" id="q26-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q26-c" class="block p-2 text-xs cursor-pointer">C. most exciting</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q26" id="q26-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q26-d" class="block p-2 text-xs cursor-pointer">D. excitinger</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q27 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="stative" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 27 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q27" id="q27-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q27-a" class="block p-2 text-xs cursor-pointer">A. know</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q27" id="q27-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q27-b" class="block p-2 text-xs cursor-pointer">B. knows</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q27" id="q27-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q27-c" class="block p-2 text-xs cursor-pointer">C. knowing</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q27" id="q27-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q27-d" class="block p-2 text-xs cursor-pointer">D. is knowing</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q28 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="comparative" data-bloom="Analyze" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 28 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q28" id="q28-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q28-a" class="block p-2 text-xs cursor-pointer">A. tall</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q28" id="q28-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q28-b" class="block p-2 text-xs cursor-pointer">B. taller</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q28" id="q28-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q28-c" class="block p-2 text-xs cursor-pointer">C. tallest</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q28" id="q28-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q28-d" class="block p-2 text-xs cursor-pointer">D. more tall</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q29 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="stative" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 29 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q29" id="q29-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q29-a" class="block p-2 text-xs cursor-pointer">A. has</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q29" id="q29-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q29-b" class="block p-2 text-xs cursor-pointer">B. have</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q29" id="q29-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q29-c" class="block p-2 text-xs cursor-pointer">C. are having</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q29" id="q29-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q29-d" class="block p-2 text-xs cursor-pointer">D. is having</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q30 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="present-simple" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 30 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q30" id="q30-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q30-a" class="block p-2 text-xs cursor-pointer">A. live</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q30" id="q30-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q30-b" class="block p-2 text-xs cursor-pointer">B. lives</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q30" id="q30-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q30-c" class="block p-2 text-xs cursor-pointer">C. living</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q30" id="q30-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q30-d" class="block p-2 text-xs cursor-pointer">D. are living</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q31 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="stative" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 31 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q31" id="q31-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q31-a" class="block p-2 text-xs cursor-pointer">A. have</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q31" id="q31-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q31-b" class="block p-2 text-xs cursor-pointer">B. has</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q31" id="q31-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q31-c" class="block p-2 text-xs cursor-pointer">C. is having</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q31" id="q31-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q31-d" class="block p-2 text-xs cursor-pointer">D. having</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q32 -->
+                    <div class="bg-white p-5 rounded-lg border border-stone-200" data-topic="gerund-infinitive" data-bloom="Apply" data-ksa="Skills">
+                        <p class="font-bold text-sm text-[#1E4620] mb-3">Item 32 Option:</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="option-card rounded border"><input type="radio" name="q32" id="q32-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q32-a" class="block p-2 text-xs cursor-pointer">A. ride</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q32" id="q32-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q32-b" class="block p-2 text-xs cursor-pointer">B. to ride</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q32" id="q32-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q32-c" class="block p-2 text-xs cursor-pointer">C. riding</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q32" id="q32-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q32-d" class="block p-2 text-xs cursor-pointer">D. rode</label></div>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <!-- SECTION D: Reading Comprehension (FCE-style) -->
+            <fieldset class="mb-12">
+                <div class="bg-academic-emerald text-white px-5 py-4 rounded-md mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b-4 border-[#D4AF37] shadow">
+                    <div>
+                        <span class="cinzel text-xs tracking-widest text-amber-300 font-bold block mb-1">PART 4: SYNTACTIC & ANALYTICAL READING</span>
+                        <h2 class="text-xl font-bold header-serif italic">Section D: Reading Comprehension & Analytical Reasoning</h2>
+                    </div>
+                    <div class="bg-emerald-950/60 py-1.5 px-3 rounded text-right">
+                        <span class="text-[10px] font-bold text-stone-300 uppercase block">Focus Metrics</span>
+                        <span class="text-xs font-bold text-emerald-200">Q33 - Q42 (Skills + Knowledge / Analyze & Evaluate)</span>
+                    </div>
+                </div>
+
+                <!-- Reading Passage -->
+                <div class="bg-ivory border border-stone-300 p-6 md:p-10 rounded-lg shadow-sm text-justify mb-8">
+                    <h3 class="text-center font-black text-2xl header-serif tracking-tight underline mb-6 text-[#1E4620]">Thai Teenagers and Their Free Time</h3>
+                    
+                    <p class="text-stone-800 leading-relaxed text-base mb-4 font-serif">
+                        A recent survey by the Thai Ministry of Education asked 1,200 teenagers across the country about their free-time habits. The results surprised many parents. While adults often believe that teenagers spend all their time on smartphones, the survey showed a more balanced picture. About 45% of teenagers reported reading books or comics regularly, and 38% said they played sports at least three times a week. Only 22% admitted spending more than four hours a day on social media.
+                    </p>
+                    <p class="text-stone-800 leading-relaxed text-base mb-4 font-serif">
+                        Putter, a Grade 10 student at Satit-NU Phitsanulok, fits this balanced profile. He enjoys reading comics on weekends and plays football with his friends after school. "I know that physical activity is important," he says, "but I also want to improve my drawing skills, so I practise every evening." Putter decided to learn the guitar this year because he believes that hobbies make life more interesting.
+                    </p>
+                    <p class="text-stone-800 leading-relaxed text-base mb-4 font-serif">
+                        Not all teenagers are as disciplined as Putter. The survey found that about 30% of teenagers want to start a new hobby but never actually begin. The main reason is that they believe they need expensive equipment or special training. Experts disagree. "Most hobbies are cheaper than people think," says Dr. Niran, a child psychologist. "Reading costs nothing, and drawing only needs a pencil and paper."
+                    </p>
+                    <p class="text-stone-800 leading-relaxed text-base mb-6 font-serif">
+                        The survey also showed that teenagers who have at least one hobby are happier and perform better in school. This is because hobbies teach patience, creativity, and time management—skills that are more useful than test scores in the long run.
+                    </p>
+
+                    <!-- Vocabulary Help Sub-Box -->
+                    <div class="bg-[#F4F7F4] border-l-4 border-academic-emerald p-4 rounded text-xs space-y-1.5 text-stone-700">
+                        <h4 class="font-bold text-sm text-[#1E4620] uppercase cinzel mb-1 tracking-wider">Vocabulary Assistance</h4>
+                        <p><strong>balanced:</strong> not extreme; mixing different things fairly.</p>
+                        <p><strong>disciplined:</strong> able to control your behaviour and work regularly.</p>
+                        <p><strong>equipment:</strong> the things needed for an activity.</p>
+                        <p><strong>psychologist:</strong> a doctor who studies the mind.</p>
+                        <p><strong>in the long run:</strong> over a long period of time.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+
+                    <!-- Q33 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Analyze" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q33</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Analyze | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">What is the main idea of the article?</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q33" id="q33-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q33-a" class="block p-3.5 text-sm cursor-pointer">A. Thai teenagers spend too much time on smartphones.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q33" id="q33-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q33-b" class="block p-3.5 text-sm cursor-pointer">B. Thai teenagers have more balanced free-time habits than adults think, and hobbies benefit them.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q33" id="q33-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q33-c" class="block p-3.5 text-sm cursor-pointer">C. Putter is the most disciplined student in Thailand.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q33" id="q33-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q33-d" class="block p-3.5 text-sm cursor-pointer">D. Hobbies are expensive and difficult to start.</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q34 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Remember" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q34</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Remember | K-S-A: Knowledge | Skills: Info. Literacy</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">According to the survey, what percentage of teenagers read books or comics regularly?</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q34" id="q34-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q34-a" class="block p-3.5 text-sm cursor-pointer">A. 22%</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q34" id="q34-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q34-b" class="block p-3.5 text-sm cursor-pointer">B. 38%</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q34" id="q34-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q34-c" class="block p-3.5 text-sm cursor-pointer">C. 45%</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q34" id="q34-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q34-d" class="block p-3.5 text-sm cursor-pointer">D. 30%</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q35 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Analyze" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q35</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Analyze | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">The word "balanced" in paragraph 1 suggests that teenagers' free-time habits _________.</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q35" id="q35-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q35-a" class="block p-3.5 text-sm cursor-pointer">A. are all the same</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q35" id="q35-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q35-b" class="block p-3.5 text-sm cursor-pointer">B. include a healthy mix of different activities</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q35" id="q35-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q35-c" class="block p-3.5 text-sm cursor-pointer">C. are mostly unhealthy</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q35" id="q35-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q35-d" class="block p-3.5 text-sm cursor-pointer">D. depend on the weather</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q36 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q36</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">According to the passage, Putter believes that physical activity is _________.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q36" id="q36-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q36-a" class="block p-3.5 text-sm cursor-pointer">A. important</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q36" id="q36-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q36-b" class="block p-3.5 text-sm cursor-pointer">B. boring</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q36" id="q36-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q36-c" class="block p-3.5 text-sm cursor-pointer">C. too tiring</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q36" id="q36-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q36-d" class="block p-3.5 text-sm cursor-pointer">D. only for adults</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q37 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q37</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Communication</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Why did Putter decide to learn the guitar this year?</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q37" id="q37-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q37-a" class="block p-3.5 text-sm cursor-pointer">A. His parents forced him to.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q37" id="q37-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q37-b" class="block p-3.5 text-sm cursor-pointer">B. He wants to become a musician.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q37" id="q37-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q37-c" class="block p-3.5 text-sm cursor-pointer">C. He believes that hobbies make life more interesting.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q37" id="q37-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q37-d" class="block p-3.5 text-sm cursor-pointer">D. It was required by his school.</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q38 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Understand" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q38</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Understand | K-S-A: Knowledge | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">According to Dr. Niran, hobbies are _________.</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q38" id="q38-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q38-a" class="block p-3.5 text-sm cursor-pointer">A. too expensive for most teenagers</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q38" id="q38-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q38-b" class="block p-3.5 text-sm cursor-pointer">B. cheaper than most people think</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q38" id="q38-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q38-c" class="block p-3.5 text-sm cursor-pointer">C. only for talented students</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q38" id="q38-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q38-d" class="block p-3.5 text-sm cursor-pointer">D. not worth the effort</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q39 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Analyze" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q39</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Analyze | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">The word "disciplined" in paragraph 3 is closest in meaning to _________.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q39" id="q39-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q39-a" class="block p-3.5 text-sm cursor-pointer">A. well-organised and self-controlled</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q39" id="q39-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q39-b" class="block p-3.5 text-sm cursor-pointer">B. lazy and unmotivated</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q39" id="q39-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q39-c" class="block p-3.5 text-sm cursor-pointer">C. talented at music</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q39" id="q39-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q39-d" class="block p-3.5 text-sm cursor-pointer">D. interested in sports</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q40 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Analyze" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q40</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Analyze | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">What does the survey conclude about teenagers who have at least one hobby?</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q40" id="q40-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q40-a" class="block p-3.5 text-sm cursor-pointer">A. They spend less time on homework.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q40" id="q40-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q40-b" class="block p-3.5 text-sm cursor-pointer">B. They are usually wealthier than others.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q40" id="q40-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q40-c" class="block p-3.5 text-sm cursor-pointer">C. They are happier and perform better in school.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q40" id="q40-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q40-d" class="block p-3.5 text-sm cursor-pointer">D. They have fewer friends than others.</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q41 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Evaluate" data-ksa="Knowledge">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q41</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Evaluate | K-S-A: Knowledge | Skills: Productivity</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">The writer's attitude toward hobbies can best be described as _________.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q41" id="q41-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q41-a" class="block p-3.5 text-sm cursor-pointer">A. critical</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q41" id="q41-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q41-b" class="block p-3.5 text-sm cursor-pointer">B. supportive</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q41" id="q41-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q41-c" class="block p-3.5 text-sm cursor-pointer">C. neutral</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q41" id="q41-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q41-d" class="block p-3.5 text-sm cursor-pointer">D. disappointed</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q42 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Analyze" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q42</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Analyze | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Which of the following is NOT mentioned in the article as a benefit of hobbies?</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q42" id="q42-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q42-a" class="block p-3.5 text-sm cursor-pointer">A. They teach patience.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q42" id="q42-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q42-b" class="block p-3.5 text-sm cursor-pointer">B. They teach creativity.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q42" id="q42-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q42-c" class="block p-3.5 text-sm cursor-pointer">C. They teach time management.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q42" id="q42-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q42-d" class="block p-3.5 text-sm cursor-pointer">D. They guarantee high scores on every exam.</label></div>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <!-- SECTION E: Sentence Transformation & Challenging Items -->
+            <fieldset class="mb-12">
+                <div class="bg-academic-emerald text-white px-5 py-4 rounded-md mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b-4 border-[#D4AF37] shadow">
+                    <div>
+                        <span class="cinzel text-xs tracking-widest text-amber-300 font-bold block mb-1">PART 5: SYNTACTIC TRANSFORMATION</span>
+                        <h2 class="text-xl font-bold header-serif italic">Section E: FCE Sentence Transformation & Reflection</h2>
+                    </div>
+                    <div class="bg-emerald-950/60 py-1.5 px-3 rounded text-right">
+                        <span class="text-[10px] font-bold text-stone-300 uppercase block">Focus Metrics</span>
+                        <span class="text-xs font-bold text-emerald-200">Q43 - Q45 (Skills + Attitudes / Evaluate)</span>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+
+                    <!-- Q43 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="comparative" data-bloom="Evaluate" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q43</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Evaluate | K-S-A: Skills | Skills: Critical Thinking</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Choose the sentence closest in meaning to: "Mt. Everest is the tallest mountain in the world."</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q43" id="q43-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q43-a" class="block p-3.5 text-sm cursor-pointer">A. No mountain in the world is taller than Mt. Everest.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q43" id="q43-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q43-b" class="block p-3.5 text-sm cursor-pointer">B. Mt. Everest is taller than any mountain.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q43" id="q43-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q43-c" class="block p-3.5 text-sm cursor-pointer">C. Mt. Everest is the most tall mountain.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q43" id="q43-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q43-d" class="block p-3.5 text-sm cursor-pointer">D. There is a mountain taller than Mt. Everest.</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q44 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Evaluate" data-ksa="Skills">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q44</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Evaluate | K-S-A: Skills | Skills: Productivity</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Identify the BEST opening sentence for a 60-word hobby essay.</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q44" id="q44-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q44-a" class="block p-3.5 text-sm cursor-pointer">A. Hobby is good.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q44" id="q44-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q44-b" class="block p-3.5 text-sm cursor-pointer">B. I have many hobbies, but my favourite is reading.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q44" id="q44-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q44-c" class="block p-3.5 text-sm cursor-pointer">C. Reading.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q44" id="q44-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q44-d" class="block p-3.5 text-sm cursor-pointer">D. I am reading now.</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Q45 -->
+                    <div class="bg-white p-6 rounded-lg border border-stone-200 shadow-sm" data-topic="reading" data-bloom="Evaluate" data-ksa="Attitudes">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-[#1E4620] font-mono text-xs px-2.5 py-1 rounded-md font-bold">Item Q45</span>
+                            <span class="text-[10px] text-stone-400 italic">Bloom: Evaluate | K-S-A: Attitudes | Skills: Self-Direction</span>
+                        </div>
+                        <p class="text-stone-800 font-bold text-base leading-relaxed mb-4">Why is proofreading your writing important?</p>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="option-card rounded border"><input type="radio" name="q45" id="q45-a" value="A" class="hidden" onchange="countQuestionsAnswered()"><label for="q45-a" class="block p-3.5 text-sm cursor-pointer">A. To catch errors and improve clarity.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q45" id="q45-b" value="B" class="hidden" onchange="countQuestionsAnswered()"><label for="q45-b" class="block p-3.5 text-sm cursor-pointer">B. To copy other people's ideas.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q45" id="q45-c" value="C" class="hidden" onchange="countQuestionsAnswered()"><label for="q45-c" class="block p-3.5 text-sm cursor-pointer">C. To waste time before the deadline.</label></div>
+                            <div class="option-card rounded border"><input type="radio" name="q45" id="q45-d" value="D" class="hidden" onchange="countQuestionsAnswered()"><label for="q45-d" class="block p-3.5 text-sm cursor-pointer">D. It is not needed if you write carefully the first time.</label></div>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+        </form>
+
+        <!-- RESULTS PANEL & REPORT -->
+        <section id="results-panel" class="hidden bg-white border-2 border-[#1E4620] p-6 md:p-10 rounded-lg shadow-xl mb-12">
+            <h2 class="text-3xl font-black text-[#1E4620] header-serif text-center mb-2 cinzel">Mastery Diagnostics Report</h2>
+            <p class="text-xs text-[#D4AF37] font-bold text-center tracking-widest uppercase mb-8">Lesson 3 Performance Diagnostics Mapping</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+                <!-- Main Score Badge Card -->
+                <div class="bg-stone-50 border border-stone-200 p-6 rounded-lg text-center flex flex-col justify-center items-center shadow-sm">
+                    <span class="text-xs font-bold tracking-wider text-stone-500 uppercase">Assessment Score</span>
+                    <div id="final-score" class="text-6xl font-black text-[#1E4620] my-4 font-serif">0 / 45</div>
+                    <div id="final-percent" class="text-2xl font-bold text-amber-600">0%</div>
+                    <div id="p-medal" class="mt-4 px-4 py-1.5 bg-emerald-100 text-[#1E4620] text-xs font-bold uppercase rounded-full border border-emerald-300 shadow-sm">
+                        Calculating...
+                    </div>
+                </div>
+
+                <!-- Structured Feedback Matrix -->
+                <div class="bg-stone-50 border border-stone-200 p-6 rounded-lg lg:col-span-2 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="header-serif font-bold text-stone-800 text-lg mb-2">SATIT-NU Diagnostic Evaluation</h3>
+                        <p id="grade-commentary" class="text-stone-600 text-sm leading-relaxed mb-4">
+                            Analyzing assessment performance data streams. Please wait...
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-200 flex flex-wrap gap-3">
+                        <button onclick="revealMistakes()" class="bg-red-700 hover:bg-red-800 text-white font-bold py-2.5 px-4 rounded text-xs transition uppercase tracking-wider">
+                            Isolate Grammatical Slip Items
+                        </button>
+                        <button onclick="revealAllItems()" class="bg-stone-700 hover:bg-stone-800 text-white font-bold py-2.5 px-4 rounded text-xs transition uppercase tracking-wider">
+                            Recall Complete Exam Paper
+                        </button>
+                        <button onclick="downloadGradingReport()" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2.5 px-5 rounded text-xs transition uppercase tracking-wider flex items-center gap-1.5 shadow border border-amber-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                            Download Word Report (.doc)
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Specific Diagnostic Metrics -->
+            <div class="border border-stone-200 p-6 rounded-lg bg-stone-50/50">
+                <h3 class="header-serif font-bold text-[#1E4620] text-lg mb-4 text-center">Topic Diagnostics Matrix</h3>
+                <div class="space-y-4 max-w-4xl mx-auto">
+                    
+                    <!-- Present Simple -->
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-stone-600 mb-1">
+                            <span>Present Simple Mechanics (Spelling & Routine)</span>
+                            <span id="score-p-simple" class="text-emerald-800">0%</span>
+                        </div>
+                        <div class="w-full bg-stone-200 rounded-full h-2.5 shadow-inner">
+                            <div id="bar-p-simple" class="bg-emerald-700 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Gerund & Infinitive -->
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-stone-600 mb-1">
+                            <span>Verb Patterns (Gerund vs. Infinitive Formulas)</span>
+                            <span id="score-g-inf" class="text-emerald-800">0%</span>
+                        </div>
+                        <div class="w-full bg-stone-200 rounded-full h-2.5 shadow-inner">
+                            <div id="bar-g-inf" class="bg-emerald-700 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Stative Verbs -->
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-stone-600 mb-1">
+                            <span>Stative Verbs Systems (Cognition, State & Possession)</span>
+                            <span id="score-stative" class="text-emerald-800">0%</span>
+                        </div>
+                        <div class="w-full bg-stone-200 rounded-full h-2.5 shadow-inner">
+                            <div id="bar-stative" class="bg-emerald-700 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Adjectives Comparison -->
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-stone-600 mb-1">
+                            <span>Adjectives Preview (Comparative / Superlative)</span>
+                            <span id="score-adjectives" class="text-emerald-800">0%</span>
+                        </div>
+                        <div class="w-full bg-stone-200 rounded-full h-2.5 shadow-inner">
+                            <div id="bar-adjectives" class="bg-emerald-700 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Reading Comprehension -->
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-stone-600 mb-1">
+                            <span>Analytical Reading & Context Comprehension</span>
+                            <span id="score-reading" class="text-emerald-800">0%</span>
+                        </div>
+                        <div class="w-full bg-stone-200 rounded-full h-2.5 shadow-inner">
+                            <div id="bar-reading" class="bg-emerald-700 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Unit 1 Concept Map Visual Integration -->
+        <section class="bg-white border border-stone-300 p-6 md:p-8 rounded-lg shadow-sm">
+            <h3 class="header-serif font-black text-xl text-[#1E4620] text-center mb-6 uppercase cinzel">Lesson 3 Cognitive Abstract System Overview</h3>
+            <div class="w-full flex justify-center">
+                <!-- Clean Responsive SVG Diagram of Unit 1 Grammar Concepts -->
+                <svg viewBox="0 0 800 400" class="w-full max-w-2xl h-auto" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Center Concept node -->
+                    <rect x="310" y="165" width="180" height="70" rx="12" fill="#1E4620" stroke="#D4AF37" stroke-width="2.5" shadow="sm" />
+                    <text x="400" y="198" font-family="'Cinzel', serif" font-size="12" font-weight="black" fill="#FFFFFF" text-anchor="middle">UNIT 1 REVIEW</text>
+                    <text x="400" y="218" font-family="'Times New Roman', serif" font-size="10" font-style="italic" fill="#E8F5E9" text-anchor="middle">Grammar Consolidation</text>
+
+                    <!-- Present Simple Node -->
+                    <path d="M 310 200 L 170 100" stroke="#1E4620" stroke-width="2" stroke-dasharray="4" />
+                    <rect x="30" y="55" width="170" height="60" rx="8" fill="#FDFBF7" stroke="#1E4620" stroke-width="1.5" />
+                    <text x="115" y="80" font-family="'Playfair Display', Georgia, serif" font-size="11" font-weight="bold" fill="#1E4620" text-anchor="middle">PRESENT SIMPLE</text>
+                    <text x="115" y="96" font-family="Times" font-size="9" fill="#555555" text-anchor="middle">Routines, Schedules & Suffixes</text>
+
+                    <!-- Verb Pattern Node -->
+                    <path d="M 490 200 L 630 100" stroke="#1E4620" stroke-width="2" stroke-dasharray="4" />
+                    <rect x="600" y="55" width="170" height="60" rx="8" fill="#FDFBF7" stroke="#1E4620" stroke-width="1.5" />
+                    <text x="685" y="80" font-family="'Playfair Display', Georgia, serif" font-size="11" font-weight="bold" fill="#1E4620" text-anchor="middle">VERB PATTERNS</text>
+                    <text x="685" y="96" font-family="Times" font-size="9" fill="#555555" text-anchor="middle">Gerund (-ing) vs. Infinitive (to V)</text>
+
+                    <!-- Stative Verbs Node -->
+                    <path d="M 310 200 L 170 300" stroke="#1E4620" stroke-width="2" stroke-dasharray="4" />
+                    <rect x="30" y="285" width="170" height="60" rx="8" fill="#FDFBF7" stroke="#1E4620" stroke-width="1.5" />
+                    <text x="115" y="310" font-family="'Playfair Display', Georgia, serif" font-size="11" font-weight="bold" fill="#1E4620" text-anchor="middle">STATIVE VERBS</text>
+                    <text x="115" y="326" font-family="Times" font-size="9" fill="#555555" text-anchor="middle">Mental States & Possession (No -ing)</text>
+
+                    <!-- Adjectives Node -->
+                    <path d="M 490 200 L 630 300" stroke="#1E4620" stroke-width="2" stroke-dasharray="4" />
+                    <rect x="600" y="285" width="170" height="60" rx="8" fill="#FDFBF7" stroke="#1E4620" stroke-width="1.5" />
+                    <text x="685" y="310" font-family="'Playfair Display', Georgia, serif" font-size="11" font-weight="bold" fill="#1E4620" text-anchor="middle">COMPARISON PREVIEW</text>
+                    <text x="685" y="326" font-family="Times" font-size="9" fill="#555555" text-anchor="middle">Adjective Comparative/Superlative</text>
+
+                    <!-- Outer orbit lines -->
+                    <circle cx="400" cy="200" r="115" stroke="#D4AF37" stroke-width="0.8" fill="none" opacity="0.4" />
+                </svg>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Scholarly Footer Design -->
+    <footer class="bg-stone-900 text-stone-400 py-12 px-6 border-t-4 border-[#D4AF37] no-print text-center">
+        <div class="max-w-6xl mx-auto">
+            <span class="cinzel text-xs tracking-widest text-amber-500 font-bold block mb-2">SATIT-NU SECONDARY DEMONSTRATION SCHOOL</span>
+            <p class="text-sm scholarly-font">Lesson 3 Hybrid Midterm Mastery Assessment Engine. Designed for academic preparation.</p>
+            <p class="text-[10px] text-stone-500 mt-6">&copy; 2026 Midterm Masterplan System. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- MCQ Evaluation and Grading Engine Scripts -->
+    <script>
+        // Exact Answer Key Mapping for Lesson 3 Assessment Paper
+        const MASTER_ANSWER_KEY = {
+            q1: "B", q2: "B", q3: "C", q4: "B", q5: "C", q6: "A", q7: "B", q8: "B", q9: "B", q10: "C",
+            q11: "B", q12: "C", q13: "B", q14: "B", q15: "B", q16: "C", q17: "B", q18: "A", q19: "A", q20: "C",
+            q21: "A", q22: "C", q23: "B", q24: "B", q25: "B", q26: "B", q27: "B", q28: "B", q29: "B", q30: "A",
+            q31: "B", q32: "C", q33: "B", q34: "C", q35: "B", q36: "A", q37: "C", q38: "B", q39: "A", q40: "C",
+            q41: "B", q42: "D", q43: "A", q44: "B", q45: "A"
+        };
+
+        // Complete pedagogical grammatical explanations mapping
+        const GRAMMATICAL_EXPLANATIONS = {
+            q1: "'Know' describes a mental state, not a physical movement. Stative verbs are not used in continuous forms (*I am knowing).",
+            q2: "'Good' is an irregular adjective. Comparative is 'better' and superlative is 'best'.",
+            q3: "'Bad' is irregular. Comparative is 'worse' and superlative is 'worst'.",
+            q4: "'Know' is stative, preventing continuous (-ing) forms. The pronoun 'I' takes base plural agreement.",
+            q5: "We are comparing one mountain against all other mountains globally (3+ entities) requiring a superlative construction.",
+            q6: "We are comparing exactly two entities (She vs. Her brother) requiring a comparative ending in '-er'.",
+            q7: "The verb 'know' is a stative mental verb. Subject 'I' dictates base form agreement.",
+            q8: "'Like' represents an emotional stative state. Plural baseline pronoun 'I' demands 'like'.",
+            q9: "By grammatical definition, verbs describing a state of being, thinking, or feeling are stative verbs.",
+            q10: "'Knows' represents an internal cognitive condition, unlike 'runs' which is a dynamic kinetic activity.",
+            q11: "The verb 'decide' belongs to the grammatical category that demands a subsequent infinitive ('to' + verb).",
+            q12: "The verb 'enjoy' belongs to the category that requires a subsequent gerund ('-ing' verb).",
+            q13: "Combining 'more' with the comparative suffix '-er' creates a double comparative grammatical slip.",
+            q14: "'Interesting' contains three syllables (long adjective), thus requiring 'more' to construct its comparative.",
+            q15: "Singular subject 'Putter' demands third-person singular suffix '-s' (lives) for habitual residence.",
+            q16: "Negative singular third-person auxiliary is 'doesn't' followed immediately by the base verb form 'like'.",
+            q17: "The verb 'want' belongs to the structural category that demands a following infinitive pattern.",
+            q18: "The possessive pronoun 'yours' cannot precede a noun directly; the possessive adjective 'your' must be used.",
+            q19: "Subject 'I' combined with frequency adverb 'usually' takes the simple base form 'play'.",
+            q20: "The phrase 'more exciting than' represents the comparative marker structure for multi-syllabic adjectives.",
+            q21: "The verb 'enjoy' requires a trailing gerund, and matches singular subject agreement ('enjoys').",
+            q22: "The verb 'love' is followed here by a gerund ('playing') to represent general habitual enjoyment.",
+            q23: "Subject 'He' coupled with adverb 'usually' commands third-person singular agreement 'practises'.",
+            q24: "The verb 'want' must be followed by an infinitive construction ('to improve').",
+            q25: "The verb 'decide' must be followed by an infinitive construction ('to learn').",
+            q26: "Exciting is a long adjective, requiring the comparative modifier 'more' before the comparative indicator 'than'.",
+            q27: "Stative verb 'knows' represents mental status and matches singular subject 'He' agreement.",
+            q28: "Comparative adjective comparing his sister to him (2 people) requires the suffix '-er' (taller).",
+            q29: "Plural subject 'they' dictates simple plural agreement 'have' for possession.",
+            q30: "Plural subject 'Their parents' takes the baseline simple form 'live' for habitual routines.",
+            q31: "Singular third-person subject 'Putter' takes the irregular singular possessive stative 'has'.",
+            q32: "The verb 'prefer' takes the gerund 'riding' to indicate baseline preference for transport.",
+            q33: "The passage introduces empirical findings on balanced teen leisure habits and the subsequent psychological benefits.",
+            q34: "Paragraph 1 states explicitly that 45% of surveyed teenagers report reading books or comics regularly.",
+            q35: "A balanced state refers to a healthy, measured mixture of varied categories (exercise, reading, screen time).",
+            q36: "Putter states in his direct quotation: 'I know that physical activity is important'.",
+            q37: "Paragraph 3 indicates Putter's reasoning: 'because he believes that hobbies make life more interesting'.",
+            q38: "Dr. Niran explicitly states that most hobbies are cheaper than people realize.",
+            q39: "Disciplined is defined by self-regulation, consistency, and structured organization.",
+            q40: "The text states that teenagers with at least one hobby are happier and perform better academically.",
+            q41: "The writer consistently cites constructive case data and expert analysis to support teenager hobbies, indicating a supportive attitude.",
+            q42: "The author mentions patience, creativity, and time management, but never guarantees a flawless score on every exam.",
+            q43: "'No mountain in the world is taller than Mt. Everest' is syntactically equivalent to the superlative construction.",
+            q44: "Option B introduces the focus theme (hobbies) clearly while signaling the essay's direction.",
+            q45: "Proofreading is critical to identify syntactic errors, spelling slips, and semantic obscurities before final submission."
+        };
+
+        // Active state variables
+        let totalTimeSeconds = 40 * 60; // 40 minutes standard
+        let timerIntervalId = null;
+        let isExamActive = false;
+        let isExamSubmitted = false;
+
+        function activateExamProcess() {
+            if (isExamActive) return;
+            
+            isExamActive = true;
+            document.getElementById("welcome-card").classList.add("hidden");
+            
+            const examForm = document.getElementById("master-exam-form");
+            examForm.classList.remove("hidden");
+            // Remove disabled overlays
+            setTimeout(() => {
+                examForm.classList.remove("opacity-40", "pointer-events-none");
+            }, 50);
+
+            // Set up real-time listener to check progress
+            const inputs = document.querySelectorAll('input[type="radio"]');
+            inputs.forEach(input => {
+                input.addEventListener('change', countQuestionsAnswered);
+            });
+
+            // Start clock
+            timerIntervalId = setInterval(() => {
+                totalTimeSeconds--;
+                updateCountdownDisplay();
+                if (totalTimeSeconds <= 0) {
+                    clearInterval(timerIntervalId);
+                    processExamGrading();
+                }
+            }, 1000);
+        }
+
+        function updateCountdownDisplay() {
+            const min = Math.floor(totalTimeSeconds / 60);
+            const sec = totalTimeSeconds % 60;
+            const displayStr = `${min.toString().padStart(2, '0')}:${sec.toString().padStart(2, '0')}`;
+            document.getElementById("countdown").innerText = displayStr;
+
+            if (totalTimeSeconds <= 300) { // Color code red if under 5 minutes remains
+                const cBox = document.getElementById("countdown");
+                cBox.classList.remove("text-red-500");
+                cBox.classList.add("text-red-600", "animate-pulse");
+            }
+        }
+
+        function countQuestionsAnswered() {
+            let answered = 0;
+            for (let i = 1; i <= 45; i++) {
+                const radios = document.getElementsByName(`q${i}`);
+                for (let r = 0; r < radios.length; r++) {
+                    if (radios[r].checked) {
+                        answered++;
+                        break;
+                    }
+                }
+            }
+            const badge = document.getElementById("answered-badge");
+            badge.innerText = `${answered} / 45 Items Answered`;
+            badge.classList.remove("bg-stone-100", "text-stone-700");
+            badge.classList.add("bg-emerald-100", "text-emerald-900");
+        }
+
+        function processExamGrading() {
+            if (isExamSubmitted) return;
+            isExamSubmitted = true;
+            clearInterval(timerIntervalId);
+
+            // Lock all option inputs
+            const inputs = document.querySelectorAll('input[type="radio"]');
+            inputs.forEach(input => input.disabled = true);
+
+            let score = 0;
+            let topicMetrics = {
+                "present-simple": { correct: 0, total: 0 },
+                "gerund-infinitive": { correct: 0, total: 0 },
+                "stative": { correct: 0, total: 0 },
+                "comparative": { correct: 0, total: 0 },
+                "reading": { correct: 0, total: 0 }
+            };
+
+            for (let i = 1; i <= 45; i++) {
+                const radios = document.getElementsByName(`q${i}`);
+                let chosen = null;
+                for (let r = 0; r < radios.length; r++) {
+                    if (radios[r].checked) {
+                        chosen = radios[r].value;
+                        break;
+                    }
+                }
+
+                const correctAns = MASTER_ANSWER_KEY[`q${i}`];
+                const itemCard = document.getElementsByName(`q${i}`)[0].closest('[data-topic]');
+                const topicKey = itemCard.getAttribute("data-topic");
+
+                topicMetrics[topicKey].total++;
+
+                if (chosen === correctAns) {
+                    score++;
+                    topicMetrics[topicKey].correct++;
+                }
+
+                // Highlight options visually
+                const optionCards = itemCard.querySelectorAll('.option-card');
+                optionCards.forEach(card => {
+                    const rad = card.querySelector('input');
+                    if (rad.value === correctAns) {
+                        card.classList.add('border-green-600', 'bg-green-50', 'text-green-900', 'font-bold');
+                        card.innerHTML += ` <span class="text-green-700 ml-2 font-bold">&#10003; (Correct)</span>`;
+                    } else if (rad.checked && rad.value !== correctAns) {
+                        card.classList.add('border-red-600', 'bg-red-50', 'text-red-900');
+                        card.innerHTML += ` <span class="text-red-700 ml-2 font-bold">&#10007; (Your selection)</span>`;
+                    }
+                });
+
+                // Inject per-item explanation
+                const expBox = document.createElement('div');
+                expBox.className = "mt-4 p-4 bg-emerald-50 text-[#1E4620] text-xs border-l-4 border-[#1E4620] rounded explanation-block transition-all font-serif";
+                expBox.innerHTML = `<strong>Diagnostic Rationale:</strong> ${GRAMMATICAL_EXPLANATIONS[`q${i}`]}`;
+                itemCard.appendChild(expBox);
+            }
+
+            // Calculate diagnostics percents
+            const finalPercentVal = Math.round((score / 45) * 100);
+            document.getElementById("final-score").innerText = `${score} / 45`;
+            document.getElementById("final-percent").innerText = `${finalPercentVal}%`;
+
+            // Style visual badge based on score
+            let medal = "";
+            let commentary = "";
+            if (finalPercentVal >= 85) {
+                medal = "Gold Academic Medal";
+                commentary = "Exceptional performance, Putter! You have demonstrated advanced masterclass fluency across all tested systems. Your control of stative exceptions and dual-nature gerund/infinitive markers is highly developed, mimicking FCE baseline proficiency. Ready for the midterms!";
+                document.getElementById("p-medal").className = "mt-4 px-4 py-1.5 bg-yellow-100 text-yellow-800 text-xs font-bold uppercase rounded-full border border-yellow-300 shadow-sm";
+            } else if (finalPercentVal >= 70) {
+                medal = "Silver Academic Medal";
+                commentary = "Strong performance, Putter. You have achieved solid proficiency over core grammatical markers. Some subtle errors persist in the stative verbs possession systems and double-comparative spellings. Review your flagged slip items to secure a flawless grade.";
+                document.getElementById("p-medal").className = "mt-4 px-4 py-1.5 bg-stone-100 text-stone-800 text-xs font-bold uppercase rounded-full border border-stone-300 shadow-sm";
+            } else {
+                medal = "Bronze Standard Certification";
+                commentary = "A respectable effort, Putter. While your reading retention is solid, some structural slip items exist in your active grammar output. Specifically, pay immediate attention to subject-verb routine exceptions and the gerund-infinitive transition lists.";
+                document.getElementById("p-medal").className = "mt-4 px-4 py-1.5 bg-amber-100 text-amber-800 text-xs font-bold uppercase rounded-full border border-amber-300 shadow-sm";
+            }
+
+            document.getElementById("p-medal").innerText = medal;
+            document.getElementById("grade-commentary").innerText = commentary;
+
+            // Render topic bars
+            renderDiagnosticBar("p-simple", topicMetrics["present-simple"]);
+            renderDiagnosticBar("g-inf", topicMetrics["gerund-infinitive"]);
+            renderDiagnosticBar("stative", topicMetrics["stative"]);
+            renderDiagnosticBar("adjectives", topicMetrics["comparative"]);
+            renderDiagnosticBar("reading", topicMetrics["reading"]);
+
+            // Unhide diagnostics panel
+            document.getElementById("results-panel").classList.remove("hidden");
+            document.getElementById("results-panel").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function renderDiagnosticBar(id, data) {
+            const percent = data.total > 0 ? Math.round((data.correct / data.total) * 100) : 0;
+            document.getElementById(`score-${id}`).innerText = `${percent}% (${data.correct}/${data.total})`;
+            document.getElementById(`bar-${id}`).style.width = `${percent}%`;
+        }
+
+        // Filters
+        function revealMistakes() {
+            for (let i = 1; i <= 45; i++) {
+                const itemCard = document.getElementsByName(`q${i}`)[0].closest('[data-topic]');
+                const radios = document.getElementsByName(`q${i}`);
+                let answeredCorrectly = false;
+                for (let r = 0; r < radios.length; r++) {
+                    if (radios[r].checked && radios[r].value === MASTER_ANSWER_KEY[`q${i}`]) {
+                        answeredCorrectly = true;
+                        break;
+                    }
+                }
+                if (answeredCorrectly) {
+                    itemCard.classList.add("hidden");
+                } else {
+                    itemCard.classList.remove("hidden");
+                }
+            }
+        }
+
+        function revealAllItems() {
+            for (let i = 1; i <= 45; i++) {
+                const itemCard = document.getElementsByName(`q${i}`)[0].closest('[data-topic]');
+                itemCard.classList.remove("hidden");
+            }
+        }
+
+        function downloadGradingReport() {
+            // Retrieve score and performance variables directly from DOM
+            const scoreText = document.getElementById("final-score").innerText;
+            const percentText = document.getElementById("final-percent").innerText;
+            const medalText = document.getElementById("p-medal").innerText;
+            const commentaryText = document.getElementById("grade-commentary").innerText;
+
+            const pSimpleScore = document.getElementById("score-p-simple").innerText;
+            const gInfScore = document.getElementById("score-g-inf").innerText;
+            const stativeScore = document.getElementById("score-stative").innerText;
+            const adjScore = document.getElementById("score-adjectives").innerText;
+            const readingScore = document.getElementById("score-reading").innerText;
+
+            // Programmatically build HTML payload matching MS Word parsing rules
+            const documentContent = `
+            <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+            <head>
+                <title>Diagnostic Grading Report - Satit-NU</title>
+                <style>
+                    body {
+                        font-family: 'Times New Roman', Times, serif;
+                        color: #1a1a1a;
+                        margin: 20px;
+                    }
+                    .header {
+                        text-align: center;
+                        border-bottom: 2px solid #1e4620;
+                        padding-bottom: 10px;
+                        margin-bottom: 20px;
+                    }
+                    .header h1 {
+                        font-size: 20pt;
+                        color: #1e4620;
+                        margin: 0;
+                    }
+                    .header h2 {
+                        font-size: 12pt;
+                        color: #b8860b;
+                        margin: 5px 0 0 0;
+                        letter-spacing: 1px;
+                    }
+                    .metadata-table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        margin-bottom: 25px;
+                    }
+                    .metadata-table td {
+                        padding: 8px;
+                        border: 1px solid #dcdcdc;
+                        font-size: 10.5pt;
+                    }
+                    .table-header {
+                        background-color: #f4f7f4;
+                        font-weight: bold;
+                        color: #1e4620;
+                    }
+                    .section-title {
+                        font-size: 14pt;
+                        color: #1e4620;
+                        border-bottom: 1px solid #1e4620;
+                        padding-bottom: 3px;
+                        margin-top: 25px;
+                        margin-bottom: 10px;
+                        font-weight: bold;
+                    }
+                    .score-highlight {
+                        background-color: #fcf9f2;
+                        border: 1.5px solid #d4af37;
+                        padding: 15px;
+                        text-align: center;
+                        margin-bottom: 20px;
+                    }
+                    .score-value {
+                        font-size: 28pt;
+                        color: #1e4620;
+                        font-weight: bold;
+                    }
+                    .metric-table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        margin-top: 10px;
+                    }
+                    .metric-table th, .metric-table td {
+                        padding: 10px;
+                        border: 1px solid #dcdcdc;
+                        text-align: left;
+                        font-size: 10pt;
+                    }
+                    .metric-table th {
+                        background-color: #1e4620;
+                        color: #ffffff;
+                    }
+                </style>
+            </head>
+            <body>
+                <div class="header">
+                    <h1>SATIT-NU DEMONSTRATION SCHOOL</h1>
+                    <h2>TERM MASTERY ASSESSMENT DIAGNOSTICS REPORT</h2>
+                </div>
+
+                <table class="metadata-table">
+                    <tr>
+                        <td class="table-header" style="width:25%;">Student Name:</td>
+                        <td style="width:25%;">Putter</td>
+                        <td class="table-header" style="width:25%;">Exam Date:</td>
+                        <td style="width:25%;">June 28, 2026</td>
+                    </tr>
+                    <tr>
+                        <td class="table-header">Grade & Class:</td>
+                        <td>Mathayom 4 (Grade 10)</td>
+                        <td class="table-header">Assessment Level:</td>
+                        <td>Hybrid PET-FCE</td>
+                    </tr>
+                    <tr>
+                        <td class="table-header">Textbook Mapping:</td>
+                        <td>Smart World 2 - Lesson 3</td>
+                        <td class="table-header">Assessed Framework:</td>
+                        <td>K-S-A & Bloom's Taxonomy</td>
+                    </tr>
+                </table>
+
+                <div class="score-highlight">
+                    <span style="font-size: 11pt; font-weight: bold; color: #555555; text-transform: uppercase;">Final Cumulative Assessment Metrics</span>
+                    <div class="score-value">${scoreText} (${percentText})</div>
+                    <div style="font-size: 12pt; font-weight: bold; color: #b8860b; margin-top: 5px;">${medalText}</div>
+                </div>
+
+                <div class="section-title">I. Diagnostic Performance Abstract</div>
+                <p style="font-size: 10.5pt; line-height: 1.5; text-align: justify; margin-bottom: 20px;">
+                    ${commentaryText}
+                </p>
+
+                <div class="section-title">II. Topic Diagnostics Matrix</div>
+                <table class="metric-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 50%;">Core Grammatical & Structural Domain</th>
+                            <th style="width: 25%;">Domain Category Score</th>
+                            <th style="width: 25%;">System Diagnostics</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Present Simple Mechanics (Suffixes, Routine, Adverbs)</td>
+                            <td>${pSimpleScore}</td>
+                            <td>${parseInt(pSimpleScore) >= 80 ? "Proficient" : "Targeted Practice"}</td>
+                        </tr>
+                        <tr>
+                            <td>Verb Patterns (Gerunds & Infinitives Transitions)</td>
+                            <td>${gInfScore}</td>
+                            <td>${parseInt(gInfScore) >= 80 ? "Proficient" : "Targeted Practice"}</td>
+                        </tr>
+                        <tr>
+                            <td>Stative Verbs Systems (Mental State, Possession Rules)</td>
+                            <td>${stativeScore}</td>
+                            <td>${parseInt(stativeScore) >= 80 ? "Proficient" : "Targeted Practice"}</td>
+                        </tr>
+                        <tr>
+                            <td>Comparative & Superlative Adjectives Preview</td>
+                            <td>${adjScore}</td>
+                            <td>${parseInt(adjScore) >= 80 ? "Proficient" : "Targeted Practice"}</td>
+                        </tr>
+                        <tr>
+                            <td>Context Reading & Critical Comprehension</td>
+                            <td>${readingScore}</td>
+                            <td>${parseInt(readingScore) >= 80 ? "Proficient" : "Targeted Practice"}</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="section-title">III. Strengths, Weaknesses, and Remedial Recommendations</div>
+                
+                <h4 style="font-size: 11pt; color: #1e4620; margin-top: 15px; margin-bottom: 5px;">A. Core Academic Strengths</h4>
+                <ul style="font-size: 10pt; line-height: 1.4; margin-top: 5px;">
+                    <li>Excellent analytical speed and comprehension in Contextual Reading Comprehension tasks.</li>
+                    <li>Strong theoretical recollection of comparative structures for baseline short adjectives.</li>
+                    <li>Highly consistent identification of common, direct stative verb exceptions.</li>
+                </ul>
+
+                <h4 style="font-size: 11pt; color: #a83232; margin-top: 15px; margin-bottom: 5px;">B. Key Areas requiring Revision</h4>
+                <ul style="font-size: 10pt; line-height: 1.4; margin-top: 5px;">
+                    <li>Complex Spelling Suffix rules under Present Simple third-person parameters.</li>
+                    <li>Transition patterns for multi-syllabic adjectives and irregular forms (bad vs. worst).</li>
+                    <li>Semantic differentiation for meaning-shifting verbs (remember, stop, try).</li>
+                </ul>
+
+                <h4 style="font-size: 11pt; color: #b8860b; margin-top: 15px; margin-bottom: 5px;">C. Tailored Remedial Actions</h4>
+                <ul style="font-size: 10pt; line-height: 1.4; margin-top: 5px;">
+                    <li>Complete five minutes of daily flashcard drill sessions isolating irregular adjective transformations.</li>
+                    <li>Perform sentence-paraphrasing exercises targeting the "Stop/Try/Remember" transition markers weekly.</li>
+                    <li>Regular self-correction tracking to eliminate careless grammatical slips during long-form essay output.</li>
+                </ul>
+
+                <div style="margin-top: 40px; text-align: center; font-size: 9pt; color: #777777; border-top: 1px solid #dcdcdc; padding-top: 10px;">
+                    Report generated automatically on June 28, 2026 by Satit-NU Midterm Mastery Assessment Systems.
+                </div>
+            </body>
+            </html>
+            `;
+
+            // Package the string as a blob and generate a native download link for MS Word
+            const blob = new Blob(['\ufeff' + documentContent], {
+                type: 'application/msword'
+            });
+            const url = URL.createObjectURL(blob);
+            
+            const tempLink = document.createElement("a");
+            tempLink.href = url;
+            tempLink.download = "Putter_Grade10_Midterm_Grading_Report.doc";
+            document.body.appendChild(tempLink);
+            tempLink.click();
+            document.body.removeChild(tempLink);
+        }
+    </script>
+</body>
+</html>
